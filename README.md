@@ -1,4 +1,4 @@
-# Sami Ahmed 7777
+# SamiAhmed7777
 
 Self-hosted infrastructure and developer tooling by Sami Ahmed 7777, built with
 Coderbot — his autonomous engineering agent.
