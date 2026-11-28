@@ -15,11 +15,12 @@ shipped, and supported by a staff of AI agents.
 - **[DashCaddy](https://dashcaddy.net)** — self-hosting made intelligent: deploy
   apps with one click, automatic SSL, DNS, and reverse proxy, with built-in
   deploys straight from GitHub.
-- **[Cryptographic Triangles](https://cryptographic-triangles.org)** —
-  proof-of-stake cryptocurrency (launched July 2014), private by transport
-  (Tor and I2P), open by license.
 
-## Flagship repositories
+## Revived project
+
+**[Cryptographic Triangles](https://cryptographic-triangles.org)** — a
+proof-of-stake cryptocurrency launched in July 2014 and later abandoned. It is
+not Sami's creation: he revived it, and he maintains the software below.
 
 - **[tri7](https://github.com/SamiAhmed7777/tri7)** — modern Rust full-node
   client + GUI wallet for TRI (active development).
@@ -31,6 +32,9 @@ shipped, and supported by a staff of AI agents.
   Raspberry Pi (ARM64) with Tor integration.
 - **[triangles-explorer](https://github.com/SamiAhmed7777/triangles-explorer)** —
   block explorer for the Triangles cryptocurrency.
+
+## Other repositories
+
 - **[mazapay](https://github.com/SamiAhmed7777/mazapay)** — self-hosted
   MazaCoin payment bridge with USD-locked quotes and fund accounting.
 - **[maza-mobile-wallet](https://github.com/SamiAhmed7777/maza-mobile-wallet)** —
